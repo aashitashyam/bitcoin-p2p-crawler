@@ -1,0 +1,21 @@
+[project]
+name = "btcrawl"
+version = "0.1.0"
+description = "A small, responsible Bitcoin P2P network measurement crawler"
+authors = [{ name = "Aashita Shyam" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.24", "matplotlib>=3.7", "networkx>=3.0"]
+
+[project.scripts]
+btcrawl = "btcrawl.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["btcrawl"]
