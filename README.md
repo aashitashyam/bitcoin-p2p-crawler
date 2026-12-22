@@ -1,5 +1,7 @@
 # bitcoin-p2p-crawler
 
+![tests](https://github.com/aashitashyam/bitcoin-p2p-crawler/actions/workflows/tests.yml/badge.svg)
+
 **A small, dependency-light, responsible crawler for measuring the reachable Bitcoin peer-to-peer network.**
 
 `btcrawl` speaks the Bitcoin wire protocol directly, using only the Python standard library. It walks the network breadth-first from DNS seeds: one short handshake per node, then a `getaddr`. For each node it records:
