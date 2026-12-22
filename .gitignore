@@ -1,0 +1,22 @@
+# Crawl output: contains node IP addresses, never commit
+data/
+*.jsonl
+*.summary.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
